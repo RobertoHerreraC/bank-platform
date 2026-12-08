@@ -45,7 +45,7 @@ class MoneyTest {
         IllegalArgumentException exception = assertThrows(IllegalArgumentException.class,
                 ()-> new Money(amount, currency));
 
-        assertEquals("amount debe ser positivo", exception.getMessage());
+        assertEquals("amount no debe ser negativo", exception.getMessage());
     }
 
     @Test
@@ -101,6 +101,6 @@ class MoneyTest {
 
         IllegalArgumentException exception = assertThrows(IllegalArgumentException.class, ()-> new Money(amount, currency));
 
-        assertEquals("amount no puede tener mas de 2 decimales",exception.getMessage());
+        assertEquals("El importe debe poder representarse con dos decimales sin redondeo",exception.getMessage());
     }
 }
