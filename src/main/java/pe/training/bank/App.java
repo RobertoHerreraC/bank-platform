@@ -1,11 +1,6 @@
 package pe.training.bank;
 
-import pe.training.bank.domain.Money;
-import pe.training.bank.domain.PaymentOrder;
-
 import java.math.BigDecimal;
-import java.util.Currency;
-import java.util.UUID;
 
 /**
  * Hello world!
@@ -68,6 +63,21 @@ public class App {
          *
          * Eligio la opcion de Conservar para almacenar el importe con mayor precision, la define las persona de negocio
          *
+         */
+
+        //commits:
+        /***
+         * commit 630619d3e5c9c9d5bc11b451c47b327bff95a2d8 (HEAD -> master, origin/master, origin/HEAD)
+         * Author: Roberto Herrera <robert_hc_95@hotmail.com>
+         * Date:   Tue Dec 8 18:57:33 2026 -0500
+         *
+         *     feat: correcciones domain
+         *
+         * commit d67bac5dbf239a350abd325e717ad6e245f0ac47
+         * Author: Roberto Herrera <robert_hc_95@hotmail.com>
+         * Date:   Tue Dec 8 14:11:20 2026 -0500
+         *
+         *     commit inicial
          */
     }
 }

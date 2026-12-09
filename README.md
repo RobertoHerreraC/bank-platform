@@ -1,6 +1,6 @@
 # Nombre del Proyecto
 
-Nucleo de ordenes de pago
+Bank Platform
 
 ## Requisitos previos
 
@@ -23,7 +23,7 @@ mvn test
 Si deseas ejecutar una clase de prueba específica (por ejemplo, para validar una regla puntual):
 
 ```bash
-mvn test -Dtest=PedidoServiceTest
+mvn test -Dtest=PaymentOrderTest
 ```
 
 ### Empaquetar el proyecto

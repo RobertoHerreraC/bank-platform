@@ -19,7 +19,7 @@ public record Money(
         try{
             amount = amount.setScale(2, RoundingMode.UNNECESSARY);
         }catch (ArithmeticException a){
-            throw new IllegalArgumentException("El importe debe poder representarse con dos decimales sin redondeo");
+            throw new IllegalArgumentException("El importe debe poder representarse con dos decimales sin redondeo",a);
         }
 
     }

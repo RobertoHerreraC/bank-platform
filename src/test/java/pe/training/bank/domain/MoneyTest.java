@@ -103,4 +103,19 @@ class MoneyTest {
 
         assertEquals("El importe debe poder representarse con dos decimales sin redondeo",exception.getMessage());
     }
+
+    @Test
+    void shouldBeEqualAfterAmountNormalization(){
+        Currency currency = Currency.getInstance("PEN");
+
+        Money first = new Money(
+                new BigDecimal("100.0"),currency
+        );
+
+        Money second = new Money(
+                new BigDecimal("100.00"),currency
+        );
+
+        assertEquals(first, second);
+    }
 }
