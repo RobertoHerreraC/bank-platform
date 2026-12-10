@@ -1,6 +1,8 @@
 package pe.training.bank.domain;
 
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 import java.math.BigDecimal;
 import java.util.Currency;
@@ -36,10 +38,11 @@ class MoneyTest {
 
     }
 
-    @Test
-    void shouldRejectNegativeAmount(){
+    @ParameterizedTest
+    @ValueSource( strings = {"-0.01", "-1.00", "-100.00", "-99999.99" })
+    void shouldRejectNegativeAmount(String amounts){
 
-        BigDecimal amount = new BigDecimal("-100");
+        BigDecimal amount = new BigDecimal(amounts);
         Currency currency = Currency.getInstance("PEN");
 
         IllegalArgumentException exception = assertThrows(IllegalArgumentException.class,
